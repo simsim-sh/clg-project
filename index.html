@@ -1,0 +1,94 @@
+html (save as index.html)
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission Form</title>
+    <script src="auth.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>ADMISSION FORM</h1>
+    <h4 style="font-weight: normal;">
+        Please fill out the details below to apply for admission.
+    </h4>
+
+    <form action="#" method="post" name="admissionForm" onsubmit="validateForm(event)">
+>
+        <table>
+
+            <tr>
+                <td>*FULL NAME</td>
+                <td><input type="text" name="fullname" placeholder="Enter full name" required></td>
+            </tr>
+
+            <tr>
+                <td>*PHONE NUMBER</td>
+                <td><input type="tel" name="phone" placeholder="Enter phone number" required></td>
+            </tr>
+
+            <tr>
+                <td>*EMAIL</td>
+                <td><input type="email" name="email" placeholder="Enter your email" required></td>
+            </tr>
+
+            <tr>
+                <td>*AGE</td>
+                <td><input type="number" name="age" placeholder="Enter age" required></td>
+            </tr>
+
+            <tr>
+                <td>*10th Percentage</td>
+                <td><input type="number" name="tenth" placeholder="Enter 10th % marks" required></td>
+            </tr>
+
+            <tr>
+                <td>*12th Percentage</td>
+                <td><input type="number" name="twelfth" placeholder="Enter 12th % marks" required></td>
+            </tr>
+
+            <tr>
+                <td>JEE Percentile</td>
+                <td><input type="number" name="jee" placeholder="Enter JEE percentile"></td>
+            </tr>
+
+            <tr>
+                <td>*GENDER</td>
+                <td>
+                    <input type="radio" name="gender" value="Male" required> Male
+                    <input type="radio" name="gender" value="Female"> Female
+                    <input type="radio" name="gender" value="Others"> Others
+                </td>
+            </tr>
+
+            <tr>
+                <td>*CASTE</td>
+                <td>
+                    <select name="caste" required>
+                        <option value="">Select caste</option>
+                        <option value="General">General</option>
+                        <option value="OBC">OBC</option>
+                        <option value="SC">SC</option>
+                        <option value="ST">ST</option>
+                        <option value="EWS">EWS</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>*ADDRESS</td>
+                <td><textarea name="address" placeholder="Enter full address" required></textarea></td>
+            </tr>
+
+            <tr>
+                <td colspan="2" align="center">
+                    <button type="submit">Submit Application</button>
+                </td>
+            </tr>
+
+        </table>
+    </form>
+</body>
+</html>
